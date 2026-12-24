@@ -328,7 +328,7 @@ check lazy loading and error paths too.
 
 ## Changelog
 
-**1.3.0**
+**2.0.0**
 
 - Play directly on Sonos, Google Cast and compatible UPnP/DLNA speakers or saved speaker groups.
 - Control playback, browse the library and choose a speaker from the Media player dashboard widget.
